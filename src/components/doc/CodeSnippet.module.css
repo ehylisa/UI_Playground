@@ -51,7 +51,7 @@
 }
 
 /* Token types */
-.tag      { color: #c084fc; }   /* purple — component names */
+.tag      { color: #9f7aea; }   /* dark purple — component names */
 .attr     { color: #7dd3fc; }   /* blue   — prop names */
 .string   { color: #86efac; }   /* green  — string values */
 .bool-attr { color: #fb923c; }  /* orange — boolean shorthands */
