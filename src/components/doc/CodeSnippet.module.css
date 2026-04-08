@@ -1,0 +1,60 @@
+.wrapper {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface-2);
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.copyBtn {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: 3px 10px;
+  cursor: pointer;
+  transition: color 150ms ease-out, border-color 150ms ease-out;
+}
+
+.copyBtn:hover {
+  color: var(--color-text);
+  border-color: var(--color-text-muted);
+}
+
+.pre {
+  margin: 0;
+  padding: 20px 24px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-x: auto;
+}
+
+/* Token types */
+.tag      { color: #c084fc; }   /* purple — component names */
+.attr     { color: #7dd3fc; }   /* blue   — prop names */
+.string   { color: #86efac; }   /* green  — string values */
+.bool-attr { color: #fb923c; }  /* orange — boolean shorthands */
+.punct    { color: #64748b; }   /* slate  — < > = /> */
+.text     { color: #e8eaf0; }   /* default text color */
+.space    { color: inherit; }

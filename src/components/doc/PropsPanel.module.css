@@ -1,0 +1,104 @@
+.panel {
+  background: var(--color-surface);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  padding: 11px 20px;
+  border-bottom: 1px solid var(--color-border);
+  gap: 16px;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--color-text-muted);
+  cursor: default;
+  min-width: 88px;
+  flex-shrink: 0;
+}
+
+.control {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+/* Text input */
+.textInput {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--color-text);
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 5px 10px;
+  width: 160px;
+  outline: none;
+  transition: border-color 150ms ease-out;
+}
+
+.textInput:focus {
+  border-color: var(--color-accent);
+}
+
+/* Select */
+.select {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--color-text);
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 5px 28px 5px 10px;
+  width: 160px;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 150ms ease-out;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%238b8fa8' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+
+.select:focus {
+  border-color: var(--color-accent);
+}
+
+/* Toggle */
+.toggle {
+  width: 40px;
+  height: 22px;
+  border-radius: 11px;
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  transition: background 150ms ease-out, border-color 150ms ease-out;
+}
+
+.toggleOn {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.toggleThumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition: transform 150ms ease-out;
+  flex-shrink: 0;
+}
+
+.toggleOn .toggleThumb {
+  transform: translateX(18px);
+}

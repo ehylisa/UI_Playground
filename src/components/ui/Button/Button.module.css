@@ -1,0 +1,91 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 150ms ease-out, color 150ms ease-out,
+    border-color 150ms ease-out, opacity 150ms ease-out,
+    box-shadow 150ms ease-out;
+  outline: none;
+}
+
+/* Focus ring */
+.btn:focus-visible {
+  box-shadow: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-accent);
+}
+
+/* Disabled */
+.btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ── Sizes ─────────────────────────────────── */
+
+.small {
+  height: 28px;
+  padding: 0 12px;
+  font-size: 12px;
+  border-radius: 4px;
+  letter-spacing: 0.01em;
+}
+
+.medium {
+  height: 36px;
+  padding: 0 16px;
+  font-size: 14px;
+}
+
+.large {
+  height: 44px;
+  padding: 0 24px;
+  font-size: 15px;
+}
+
+/* ── Variants ───────────────────────────────── */
+
+/* Primary */
+.primary {
+  background: var(--color-accent);
+  color: #fff;
+}
+.primary:hover {
+  background: var(--color-accent-hover);
+}
+.primary:active {
+  background: var(--color-accent);
+  opacity: 0.85;
+}
+
+/* Secondary */
+.secondary {
+  background: var(--color-surface-2);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+.secondary:hover {
+  background: var(--color-surface);
+  border-color: color-mix(in srgb, var(--color-border) 80%, var(--color-text));
+}
+.secondary:active {
+  background: var(--color-bg);
+}
+
+/* Ghost */
+.ghost {
+  background: transparent;
+  color: var(--color-text-muted);
+}
+.ghost:hover {
+  background: var(--color-surface-2);
+  color: var(--color-text);
+}
+.ghost:active {
+  background: var(--color-surface);
+}
