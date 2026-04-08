@@ -11,7 +11,7 @@ const NAV = [
     items: [
       { label: 'Button', to: '/components/button' },
       { label: 'Input',  to: '/components/input' },
-      { label: 'Badge',  soon: true },
+      { label: 'Badge',  to: '/components/badge' },
       { label: 'Card',   to: '/components/card' },
     ],
   },
@@ -31,22 +31,15 @@ export default function Sidebar() {
             <ul className={styles.list}>
               {group.items.map((item) => (
                 <li key={item.label}>
-                  {item.soon ? (
-                    <span className={`${styles.link} ${styles.soon}`}>
-                      {item.label}
-                      <span className={styles.badge}>soon</span>
-                    </span>
-                  ) : (
-                    <NavLink
-                      to={item.to}
-                      end
-                      className={({ isActive }) =>
-                        `${styles.link} ${isActive ? styles.active : ''}`
-                      }
-                    >
-                      {item.label}
-                    </NavLink>
-                  )}
+                  <NavLink
+                    to={item.to}
+                    end
+                    className={({ isActive }) =>
+                      `${styles.link} ${isActive ? styles.active : ''}`
+                    }
+                  >
+                    {item.label}
+                  </NavLink>
                 </li>
               ))}
             </ul>

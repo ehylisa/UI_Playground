@@ -4,6 +4,7 @@ import Home from './pages/Home'
 import ButtonDoc from './pages/ButtonDoc'
 import InputDoc from './pages/InputDoc'
 import CardDoc from './pages/CardDoc'
+import BadgeDoc from './pages/BadgeDoc'
 import styles from './App.module.css'
 
 export default function App() {
@@ -17,6 +18,7 @@ export default function App() {
             <Route path="/components/button" element={<ButtonDoc />} />
             <Route path="/components/input" element={<InputDoc />} />
             <Route path="/components/card" element={<CardDoc />} />
+            <Route path="/components/badge" element={<BadgeDoc />} />
           </Routes>
         </main>
       </div>
